@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.78](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.77...v3.0.78) (2026-11-30)
+
+
+### Build System
+
+* **deps-dev:** bump @typescript-eslint/parser from 8.73.0 to 8.74.0 ([#774](https://github.com/viamin/homebridge-rise-garden/issues/774)) ([dad20d1](https://github.com/viamin/homebridge-rise-garden/commit/dad20d15c7a8eeefe9b9f268cb5e2fba65130823))
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 4 updates ([#773](https://github.com/viamin/homebridge-rise-garden/issues/773)) ([61de4e6](https://github.com/viamin/homebridge-rise-garden/commit/61de4e6f07309368a25a92b09a216e268829fb4c))
+* **deps:** bump github/codeql-action from 4.39.4 to 4.39.5 ([#772](https://github.com/viamin/homebridge-rise-garden/issues/772)) ([d2cee80](https://github.com/viamin/homebridge-rise-garden/commit/d2cee80ba12a5385b0b0927a23084c2f634ed563))
+
 ## [3.0.77](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.76...v3.0.77) (2026-11-23)
 
 
