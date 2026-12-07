@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.0.78](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.77...v3.0.78) (2026-12-07)
+
+
+### Build System
+
+* **deps-dev:** bump @typescript-eslint/parser from 8.73.0 to 8.74.0 ([#774](https://github.com/viamin/homebridge-rise-garden/issues/774)) ([dad20d1](https://github.com/viamin/homebridge-rise-garden/commit/dad20d15c7a8eeefe9b9f268cb5e2fba65130823))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#776](https://github.com/viamin/homebridge-rise-garden/issues/776)) ([98d8b64](https://github.com/viamin/homebridge-rise-garden/commit/98d8b64520283b6e77ca0e43ed66c87fe49e1b74))
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 4 updates ([#773](https://github.com/viamin/homebridge-rise-garden/issues/773)) ([61de4e6](https://github.com/viamin/homebridge-rise-garden/commit/61de4e6f07309368a25a92b09a216e268829fb4c))
+* **deps-dev:** bump the dev-dependencies group with 4 updates ([#778](https://github.com/viamin/homebridge-rise-garden/issues/778)) ([e58969d](https://github.com/viamin/homebridge-rise-garden/commit/e58969daff95804fa95cd5f3c0ac2affef2bb695))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#777](https://github.com/viamin/homebridge-rise-garden/issues/777)) ([3604e55](https://github.com/viamin/homebridge-rise-garden/commit/3604e5516b538c2297c09696e523954da5062159))
+* **deps:** bump axios from 1.21.1 to 1.22.0 ([#779](https://github.com/viamin/homebridge-rise-garden/issues/779)) ([8d9c288](https://github.com/viamin/homebridge-rise-garden/commit/8d9c288eeb9d042e645a684197ee4063a9e2cf63))
+* **deps:** bump github/codeql-action from 4.39.4 to 4.39.5 ([#772](https://github.com/viamin/homebridge-rise-garden/issues/772)) ([d2cee80](https://github.com/viamin/homebridge-rise-garden/commit/d2cee80ba12a5385b0b0927a23084c2f634ed563))
+* **deps:** bump ws from 7.5.13 to 7.5.14 ([#780](https://github.com/viamin/homebridge-rise-garden/issues/780)) ([9542ea5](https://github.com/viamin/homebridge-rise-garden/commit/9542ea5f6a3986ec791c9a03bfc03aa61ba8b408))
+
 ## [3.0.77](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.76...v3.0.77) (2026-11-23)
 
 
