@@ -1,43 +1,56 @@
 {
   "status": "passed",
-  "summary": "The CI dependency-resolution failure is fixed by resolving TypeScript 6.0.3, within the declared peer ranges of TypeScript ESLint 8.74.0 and ts-jest 29.4.15.",
+  "summary": "The CI npm ci ERESOLVE failure is fixed by reverting typescript to 6.0.3 — the latest release inside the typescript >=4.8.4 <6.1.0 peer range required by @typescript-eslint 8.75.0 — while keeping this PR's other bumps: @types/node 26.6.12, @typescript-eslint/eslint-plugin 8.75.0, and eslint 10.17.0.",
   "acceptance_criteria": [
     {
       "id": "AC-1",
       "status": "passed",
       "verification": {
         "kind": "unit_or_service_test",
-        "rationale": "A clean npm installation, lint, TypeScript build, and Jest execution complete with the committed dependency lockfile.",
+        "rationale": "A clean npm ci (node_modules removed first) resolves the committed lockfile without peer conflicts, and the remaining CI steps (npm run lint, npm run build, npm test) all exit 0 against that install.",
         "limitations": [
-          "Verification ran under Node.js 24.18.0; CI also runs Node.js 20 and 22.",
-          "Jest reported that the repository contains no tests."
+          "Verification ran under Node.js 24.18.0 with npm 11.16.0; CI also runs Node.js 20 and 22.",
+          "The repository contains no test files, so npm test (jest --passWithNoTests) executes no tests; it only verifies the CI test step exits 0.",
+          "TypeScript 7.0.2 remains incompatible with the typescript-eslint toolchain; when a typescript-eslint release supports TypeScript 7, this revert should be superseded."
         ],
         "inputs": [
           {
             "type": "repository_file",
             "path": "package.json",
-            "revision": "97ad8a4ee842fa133853d3026421012a72eeb584",
+            "revision": "f5c174dcb52460a9120917bc931f2ddc0451c5b8",
             "digest": "f4b5da1355d4f8c95b317b2ed889bce01184f0bec0d639bbcce6c4567461ec23"
           },
           {
             "type": "repository_file",
             "path": "package-lock.json",
-            "revision": "97ad8a4ee842fa133853d3026421012a72eeb584",
-            "digest": "353616c4edb320c96ab525cfa5eb111664f465a702f2c7db63737c701fcdf5e5"
+            "revision": "f5c174dcb52460a9120917bc931f2ddc0451c5b8",
+            "digest": "1db68d367a43f12c0909042c5aa05e12fd8d9550bc60a3b4748d3e307917ab80"
           }
         ],
         "references": [
           {
             "locator": "package.json:53",
-            "result": "TypeScript constrained to ^6.0.3."
+            "result": "typescript constrained to ^6.0.3, satisfying @typescript-eslint/eslint-plugin's peer range (>=4.8.4 <6.1.0)."
           },
           {
-            "locator": "package-lock.json:9213",
-            "result": "Clean npm ci resolved typescript@6.0.3 successfully."
+            "locator": "package-lock.json:9007",
+            "result": "typescript pinned at 6.0.3 (entry byte-identical to main)."
           },
           {
-            "locator": "npm ci; npm run lint; npm run build; npm test",
-            "result": "passed"
+            "locator": "package-lock.json:2763",
+            "result": "@typescript-eslint/eslint-plugin pinned at 8.75.0."
+          },
+          {
+            "locator": "package-lock.json:4663",
+            "result": "eslint pinned at 10.17.0."
+          },
+          {
+            "locator": "package-lock.json:2722",
+            "result": "@types/node pinned at 26.6.12."
+          },
+          {
+            "locator": "rm -rf node_modules && npm ci; npm run lint; npm run build; npm test",
+            "result": "passed (all exited 0; npm ci reproduced no ERESOLVE)"
           }
         ]
       }
