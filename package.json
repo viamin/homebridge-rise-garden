@@ -1,7 +1,7 @@
 {
     "displayName": "Homebridge Rise Garden",
     "name": "homebridge-rise-garden",
-    "version": "3.0.77",
+    "version": "3.0.78",
     "description": "A Homebridge plugin to control the lights on your Rise Garden from HomeKit.",
     "license": "Apache-2.0",
     "repository": {
@@ -50,6 +50,6 @@
         "rimraf": "^6.0.1",
         "ts-jest": "^29.0.0",
         "ts-node": "^10.3.0",
-    "typescript": "^6.0.3"
+        "typescript": "^6.0.3"
     }
 }
