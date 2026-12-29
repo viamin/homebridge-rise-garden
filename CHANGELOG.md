@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.79](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.78...v3.0.79) (2026-12-29)
+
+
+### Build System
+
+* **deps-dev:** bump the dev-dependencies group with 4 updates ([#789](https://github.com/viamin/homebridge-rise-garden/issues/789)) ([4b97a80](https://github.com/viamin/homebridge-rise-garden/commit/4b97a8044b890f74cd47a5854cbe6b4cea4dddc5))
+
 ## [3.0.78](https://github.com/viamin/homebridge-rise-garden/compare/v3.0.77...v3.0.78) (2026-12-28)
 
 
